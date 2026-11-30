@@ -327,6 +327,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1352-product-of-the-last-k-numbers) |
 | [1353-find-resultant-array-after-removing-anagrams](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1353-find-resultant-array-after-removing-anagrams) |
+| [1357-apply-discount-every-n-orders](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1390-four-divisors](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1390-four-divisors) |
 | [1402-count-square-submatrices-with-all-ones](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1402-count-square-submatrices-with-all-ones) |
@@ -549,6 +550,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 | [1264-maximum-number-of-words-you-can-type](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1264-maximum-number-of-words-you-can-type) |
 | [1297-maximum-number-of-balloons](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1297-maximum-number-of-balloons) |
 | [1353-find-resultant-array-after-removing-anagrams](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1353-find-resultant-array-after-removing-anagrams) |
+| [1357-apply-discount-every-n-orders](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1357-apply-discount-every-n-orders) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [1500-count-largest-group](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1500-count-largest-group) |
 | [1510-find-lucky-integer-in-an-array](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1510-find-lucky-integer-in-an-array) |
@@ -919,6 +921,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 | [0535-encode-and-decode-tinyurl](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0535-encode-and-decode-tinyurl) |
 | [0817-design-hashmap](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0817-design-hashmap) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1357-apply-discount-every-n-orders) |
 | [1995-finding-pairs-with-a-certain-sum](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1995-finding-pairs-with-a-certain-sum) |
 | [2023-design-movie-rental-system](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2023-design-movie-rental-system) |
 | [2169-simple-bank-system](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2169-simple-bank-system) |
