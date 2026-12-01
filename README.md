@@ -36,6 +36,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 | [0900-reordered-power-of-2](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0900-reordered-power-of-2) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1018-largest-perimeter-triangle](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1018-largest-perimeter-triangle) |
+| [1201-ugly-number-iii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1201-ugly-number-iii) |
 | [1266-minimum-time-visiting-all-points](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1266-minimum-time-visiting-all-points) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1352-product-of-the-last-k-numbers) |
 | [1390-four-divisors](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1390-four-divisors) |
@@ -646,6 +647,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 | [0611-valid-triangle-number](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0611-valid-triangle-number) |
 | [0794-swim-in-rising-water](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0794-swim-in-rising-water) |
 | [0808-number-of-matching-subsequences](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0808-number-of-matching-subsequences) |
+| [1201-ugly-number-iii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1201-ugly-number-iii) |
 | [1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -842,6 +844,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1201-ugly-number-iii) |
 | [2324-find-triangular-sum-of-an-array](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2324-find-triangular-sum-of-an-array) |
 | [2415-count-the-number-of-ideal-arrays](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2415-count-the-number-of-ideal-arrays) |
 | [3201-distribute-candies-among-children-ii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3201-distribute-candies-among-children-ii) |
@@ -853,6 +856,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1201-ugly-number-iii) |
 | [2307-replace-non-coprime-numbers-in-array](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2307-replace-non-coprime-numbers-in-array) |
 | [2415-count-the-number-of-ideal-arrays](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2415-count-the-number-of-ideal-arrays) |
 | [2753-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2753-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
@@ -1413,4 +1417,20 @@ For a comprehensive roadmap and solutions, including video explanations for each
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
