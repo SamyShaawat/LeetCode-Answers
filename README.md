@@ -1202,6 +1202,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 ## Topological Sort
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1986-largest-color-value-in-a-directed-graph](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1986-largest-color-value-in-a-directed-graph) |
 ## Memoization
 |  |
@@ -1222,6 +1223,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1267-count-servers-that-communicate) |
 | [1339-maximum-product-of-splitted-binary-tree](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1339-maximum-product-of-splitted-binary-tree) |
@@ -1250,6 +1252,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 | [0945-snakes-and-ladders](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0945-snakes-and-ladders) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1267-count-servers-that-communicate) |
 | [1424-maximum-candies-you-can-get-from-boxes](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1424-maximum-candies-you-can-get-from-boxes) |
@@ -1390,6 +1393,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2076-process-restricted-friend-requests) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3650-minimum-cost-path-with-edge-reversals) |
@@ -1440,4 +1444,8 @@ For a comprehensive roadmap and solutions, including video explanations for each
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1201-ugly-number-iii) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
