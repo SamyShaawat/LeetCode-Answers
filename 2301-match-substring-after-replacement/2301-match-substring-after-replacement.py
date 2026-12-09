@@ -1,19 +1,25 @@
 class Solution:
     def matchReplacement(self, s: str, sub: str, mappings: List[List[str]]) -> bool:
+        if sub in s:
+            return True
+        if len(sub) > len(s):
+            return False
         can = {}
         for a, b in mappings:
             can[a] = can.get(a, a) + b
-        mask = {}
-        get = mask.get
-        bit = 1
+        zero = dict.fromkeys(map(ord, set(s)), '0')
+        cache = {}
+        r = (1 << len(s)) - 1
+        j = 0
         for c in sub:
-            for x in can.get(c, c):
-                mask[x] = get(x, 0) | bit
-            bit <<= 1
-        hi = bit >> 1
-        d = 0
-        for ch in s:
-            d = ((d << 1) | 1) & get(ch, 0)
-            if d & hi:
-                return True
-        return False
+            q = cache.get(c)
+            if q is None:
+                t = zero.copy()
+                for x in can.get(c, c):
+                    t[ord(x)] = '1'
+                q = cache[c] = int(s.translate(t), 2)
+            r &= q << j
+            if not r:
+                return False
+            j += 1
+        return True
