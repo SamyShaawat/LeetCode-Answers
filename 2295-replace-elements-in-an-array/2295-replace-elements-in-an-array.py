@@ -1,8 +1,7 @@
 class Solution:
     def arrayChange(self, nums: List[int], operations: List[List[int]]) -> List[int]:
-        pos = {v: i for i, v in enumerate(nums)}
-        for a, b in operations:
-            i = pos.pop(a)
-            nums[i] = b
-            pos[b] = i
-        return nums
+        m = {}
+        g = m.get
+        for a, b in reversed(operations):
+            m[a] = g(b, b)
+        return [g(x, x) for x in nums]
