@@ -3,20 +3,20 @@ class Solution:
         n, m = len(s), len(t)
         if n > m:
             return False
-        suf = [-1] * n
-        suf[-1] = j = m
+        suf = [-1] * (n + 1)
+        suf[n] = j = m
         rf = t.rfind
-        for i in range(n - 1, 0, -1):
+        for i in range(n - 1, -1, -1):
             j = rf(s[i], 0, j)
             if j < 0:
                 break
-            suf[i - 1] = j
+            suf[i] = j
         fd = t.find
         p = 0
-        for c, q in zip(s, suf):
-            if p < q:
+        for i in range(n):
+            if p < suf[i + 1]:
                 return True
-            p = fd(c, p) + 1
+            p = fd(s[i], p) + 1
             if not p:
                 return False
         return True
