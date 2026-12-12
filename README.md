@@ -98,6 +98,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 | [3666-minimum-operations-to-equalize-binary-string](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3666-minimum-operations-to-equalize-binary-string) |
 | [3676-smallest-number-with-all-set-bits](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3676-smallest-number-with-all-set-bits) |
 | [3682-count-the-number-of-arrays-with-k-matching-adjacent-elements](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3682-count-the-number-of-arrays-with-k-matching-adjacent-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3744-minimum-operations-to-make-array-elements-zero](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3744-minimum-operations-to-make-array-elements-zero) |
 | [3754-maximum-manhattan-distance-after-k-changes](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3754-maximum-manhattan-distance-after-k-changes) |
@@ -509,6 +510,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 | [3693-climbing-stairs-ii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3693-climbing-stairs-ii) |
 | [3719-longest-balanced-subarray-i](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3719-longest-balanced-subarray-i) |
 | [3721-longest-balanced-subarray-ii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3721-longest-balanced-subarray-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3733-length-of-longest-v-shaped-diagonal-segment](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3733-length-of-longest-v-shaped-diagonal-segment) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3741-reschedule-meetings-for-maximum-free-time-ii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3741-reschedule-meetings-for-maximum-free-time-ii) |
@@ -756,6 +758,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3640-maximum-frequency-of-an-element-after-performing-operations-ii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3640-maximum-frequency-of-an-element-after-performing-operations-ii) |
 | [3647-zero-array-transformation-iii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3647-zero-array-transformation-iii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3748-sort-matrix-by-diagonals](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3748-sort-matrix-by-diagonals) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Greedy
@@ -812,6 +815,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 | [3620-maximum-number-of-distinct-elements-after-operations](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3620-maximum-number-of-distinct-elements-after-operations) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3647-zero-array-transformation-iii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3647-zero-array-transformation-iii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3741-reschedule-meetings-for-maximum-free-time-ii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3741-reschedule-meetings-for-maximum-free-time-ii) |
 | [3743-reschedule-meetings-for-maximum-free-time-i](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3743-reschedule-meetings-for-maximum-free-time-i) |
 | [3788-maximum-unique-subarray-sum-after-deletion](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/3788-maximum-unique-subarray-sum-after-deletion) |
