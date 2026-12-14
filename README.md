@@ -146,6 +146,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 | [1700-minimum-time-to-make-rope-colorful](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1700-minimum-time-to-make-rope-colorful) |
 | [1747-lexicographically-smallest-string-after-applying-operations](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1747-lexicographically-smallest-string-after-applying-operations) |
 | [1818-maximum-score-from-removing-substrings](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1818-maximum-score-from-removing-substrings) |
+| [1844-replace-all-digits-with-characters](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1844-replace-all-digits-with-characters) |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1930-unique-length-3-palindromic-subsequences) |
 | [1980-find-unique-binary-string](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1980-find-unique-binary-string) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2059-unique-length-3-palindromic-subsequences) |
