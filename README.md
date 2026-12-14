@@ -240,6 +240,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 | [2054-two-best-non-overlapping-events](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2054-two-best-non-overlapping-events) |
 | [2061-painting-a-grid-with-three-different-colors](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2061-painting-a-grid-with-three-different-colors) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2147-number-of-ways-to-divide-a-long-corridor](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2147-number-of-ways-to-divide-a-long-corridor) |
 | [2267-minimum-difference-in-sums-after-removal-of-elements](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2267-minimum-difference-in-sums-after-removal-of-elements) |
@@ -374,6 +375,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 | [2048-build-array-from-permutation](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2048-build-array-from-permutation) |
 | [2054-two-best-non-overlapping-events](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2054-two-best-non-overlapping-events) |
 | [2079-delete-duplicate-folders-in-system](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2079-delete-duplicate-folders-in-system) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2097-valid-arrangement-of-pairs) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2137-final-value-of-variable-after-performing-operations) |
@@ -1159,6 +1161,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 | [1895-largest-magic-square](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1895-largest-magic-square) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1970-last-day-where-you-can-still-cross) |
 | [1975-maximum-matrix-sum](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1975-maximum-matrix-sum) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2244-number-of-laser-beams-in-a-bank](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2244-number-of-laser-beams-in-a-bank) |
 | [2343-count-unguarded-cells-in-the-grid](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2343-count-unguarded-cells-in-the-grid) |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2435-paths-in-matrix-whose-sum-is-divisible-by-k) |
