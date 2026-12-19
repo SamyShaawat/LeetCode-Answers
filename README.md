@@ -148,6 +148,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 | [1818-maximum-score-from-removing-substrings](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1818-maximum-score-from-removing-substrings) |
 | [1844-replace-all-digits-with-characters](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1844-replace-all-digits-with-characters) |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1930-unique-length-3-palindromic-subsequences) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1980-find-unique-binary-string](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1980-find-unique-binary-string) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2059-unique-length-3-palindromic-subsequences) |
 | [2079-delete-duplicate-folders-in-system](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2079-delete-duplicate-folders-in-system) |
@@ -368,6 +369,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1895-largest-magic-square](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1895-largest-magic-square) |
 | [1917-maximum-average-pass-ratio](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1917-maximum-average-pass-ratio) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1970-last-day-where-you-can-still-cross) |
 | [1975-maximum-matrix-sum](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1975-maximum-matrix-sum) |
 | [1980-find-unique-binary-string](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1980-find-unique-binary-string) |
@@ -655,6 +657,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1621-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1621-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2320-find-all-k-distant-indices-in-an-array](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2320-find-all-k-distant-indices-in-an-array) |
 | [2392-successful-pairs-of-spells-and-potions](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2392-successful-pairs-of-spells-and-potions) |
 | [2497-maximum-matching-of-players-with-trainers](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/2497-maximum-matching-of-players-with-trainers) |
