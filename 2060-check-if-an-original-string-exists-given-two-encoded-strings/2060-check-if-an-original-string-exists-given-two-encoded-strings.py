@@ -18,6 +18,39 @@ class Solution:
                 r2[j] = lst
                 if j == 0 or s2[j - 1] > '9':
                     tot2 += v
+        # quick DFS with a small budget: finds most 'true' answers early
+        seen = set(); add = seen.add
+        stack = [(0, 0, 0)]; push = stack.append; pop = stack.pop
+        budget = 300
+        while stack and budget:
+            st = pop()
+            if st in seen:
+                continue
+            add(st); budget -= 1
+            i, j, d = st
+            R = r1[i]
+            if R:
+                for k, v in R:
+                    push((k, j, d + v))
+                continue
+            R = r2[j]
+            if R:
+                for k, v in R:
+                    push((i, k, d - v))
+                continue
+            if d > 0:
+                if j < n2:
+                    push((i, j + 1, d - 1))
+            elif d < 0:
+                if i < n1:
+                    push((i + 1, j, d + 1))
+            elif i < n1:
+                if j < n2 and s1[i] == s2[j]:
+                    push((i + 1, j + 1, 0))
+            elif j == n2:
+                return True
+        if not stack:
+            return False
         off = tot2 + n2 + 1          # bit index = d + off, keeps every reachable d >= 0
         Z = 1 << off
         NEG = Z - 1
