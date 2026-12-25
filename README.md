@@ -26,6 +26,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 | [0342-power-of-four](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0672-bulb-switcher-ii) |
 | [0679-24-game](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0679-24-game) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0797-rabbits-in-forest](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0797-rabbits-in-forest) |
@@ -1013,6 +1014,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 | [0231-power-of-two](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0342-power-of-four) |
 | [0401-binary-watch](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0401-binary-watch) |
+| [0672-bulb-switcher-ii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0693-binary-number-with-alternating-bits) |
 | [0756-pyramid-transition-matrix](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0756-pyramid-transition-matrix) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
@@ -1254,6 +1256,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 | [0110-balanced-binary-tree](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0110-balanced-binary-tree) |
 | [0386-lexicographical-numbers](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0386-lexicographical-numbers) |
 | [0417-pacific-atlantic-water-flow](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0417-pacific-atlantic-water-flow) |
+| [0672-bulb-switcher-ii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0672-bulb-switcher-ii) |
 | [0794-swim-in-rising-water](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0794-swim-in-rising-water) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
@@ -1285,6 +1288,7 @@ For a comprehensive roadmap and solutions, including video explanations for each
 | ------- |
 | [0407-trapping-rain-water-ii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0407-trapping-rain-water-ii) |
 | [0417-pacific-atlantic-water-flow](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0417-pacific-atlantic-water-flow) |
+| [0672-bulb-switcher-ii](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0672-bulb-switcher-ii) |
 | [0794-swim-in-rising-water](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0794-swim-in-rising-water) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0945-snakes-and-ladders](https://github.com/SamyShaawat/LeetCode-Answers/tree/master/0945-snakes-and-ladders) |
